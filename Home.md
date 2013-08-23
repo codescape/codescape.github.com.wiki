@@ -1,1 +1,3 @@
-Welcome to the codescape.github.com wiki!
+Welcome to my personal wiki, where I am keeping some notes...
+
+[ [[Git]] ]
