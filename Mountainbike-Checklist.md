@@ -1,6 +1,6 @@
 Dinge, die man bei einer anständigen Mountainbiketour dabei haben sollte:
 
-## Basics
+### Basics
 
 * Mountainbike
 * Helm
@@ -8,7 +8,7 @@ Dinge, die man bei einer anständigen Mountainbiketour dabei haben sollte:
 * Handschuhe
 * Regenkleidung
 
-## Sicherheit
+### Sicherheit
 
 * Handy
 * Erste-Hilfe-Paket
@@ -16,18 +16,18 @@ Dinge, die man bei einer anständigen Mountainbiketour dabei haben sollte:
 * Krankenversicherungskarte
 * Licht
 
-## Spielzeug
+### Spielzeug
 
 * GPS + Batterien + Track
 * Kamera + Speicherkarte 
 
-## Verpflegung
+### Verpflegung
 
 * Rucksack + Trinkblase + Wasser
 * Riegel
 * Geld
 
-## Werkzeug
+### Werkzeug
 
 * Pumpe
 * Werkzeug (Minitool)
