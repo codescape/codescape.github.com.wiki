@@ -1,3 +1,3 @@
 Welcome to my personal wiki, where I am keeping some notes...
 
-[ [[Git]] | [[MySql]] ]
+[ [[Git]] | [[MySQL]] ]
