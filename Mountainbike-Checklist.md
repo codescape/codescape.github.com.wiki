@@ -34,3 +34,5 @@ Dinge, die man bei einer anständigen Mountainbiketour dabei haben sollte:
 * [ ] Reifenheber 2x
 * [ ] Ersatzschlauch
 * [ ] Federgabelpumpe
+* [ ] Schaltauge
+* [ ] Kettenschloss
