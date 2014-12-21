@@ -12,7 +12,7 @@
 | Griffe | [Ergon GE1 Lenkergriffe black/universal](https://www.bike-components.de/de/Ergon/GE1-Lenkergriffe-p38328/) |  | 34,95 € |
 | Reifen vorne | [Schwalbe Magic Mary Evolution Super Gravity VertStar Faltreifen Modell 2015]() |  | 36,95 € |
 | Reifen hinten | [Schwalbe Magic Mary Evolution Super Gravity VertStar Faltreifen Modell 2015]() |  | 36,95 € |
-| Schläuche | [Schwalbe Schlauch 21F](https://www.bike-components.de/de/Schwalbe/Schlauch-21F-p37531/) |  | 13,90 € |
+| Schläuche | [Schwalbe Schlauch 21F](https://www.bike-components.de/de/Schwalbe/Schlauch-21F-p37531/) x 2 |  | 13,90 € |
 | Felgenband | []() |  |  |
 | Sattelstütze | []() |  |  |
 | Pedale | []() |  |  |
