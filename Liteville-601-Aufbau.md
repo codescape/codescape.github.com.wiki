@@ -14,7 +14,7 @@
 | Reifen hinten | [Schwalbe Magic Mary Evolution Super Gravity VertStar Faltreifen Modell 2015]() |  | 36,95 € |
 | Sattelstütze | [Rock Shox Reverb Stealth 150mm Sattelstütze Remote Matchmaker links](https://www.bike-components.de/de/Rock-Shox/Reverb-Stealth-150mm-Sattelstuetze-Remote-Matchmaker-links-p36178/) |  | 249,00 € |
 | Pedale | [Hope F20 Plattformpedale schwarz](https://www.bike-components.de/de/Hope/F20-Plattformpedale-p33410/) |  | 135,00 € |
-| Sattel | [Selle Italia SLR X-Cross Flow Sattel Modell 2015](https://www.bike-components.de/de/Selle-Italia/SLR-X-Cross-Flow-Sattel-Modell-2015-p42130/) |  | 115,0 € |
+| Sattel | [Selle Italia SLR X-Cross Flow Sattel Modell 2015 schwarz/universal](https://www.bike-components.de/de/Selle-Italia/SLR-X-Cross-Flow-Sattel-Modell-2015-p42130/) |  | 115,0 € |
 | Steuersatz | [Syntace SuperSpin tapered](https://www.bike-components.de/de/Syntace/SuperSpin-tapered-fuer-Liteville-601-ab-Mk1-301-ab-MK8-p30000/) |  | 84,00 € |
 
 Macht das Sinn?
