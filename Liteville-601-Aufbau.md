@@ -22,8 +22,10 @@ Macht das Sinn?
 * Laufradsatz vorne 27,5" und hinten 26"?
 
 * Felgenband für tubeless oder nicht?
+
 | Felgenband | []() |  |  |
 | Schläuche | [Schwalbe Schlauch 21F](https://www.bike-components.de/de/Schwalbe/Schlauch-21F-p37531/) x 2 |  | 13,90 € |
 
-* Kettenfühurng für 1-fach?
+* Kettenführung für 1-fach?
+
 | Kettenführung | [Syntace SCS II Kettenführung Typ II 301/601](https://www.bike-components.de/de/Syntace/SCS-II-Kettenfuehrung-Typ-II-301-601-p29097/) |  | 128,00 € |
