@@ -6,4 +6,4 @@ Welcome to my personal wiki, where I am keeping some notes...
 
 ### Hobbies
 
-[ [[Mountainbike Checklist]] | [[Liteville 601 Aufbau]] ]
+[ [[Mountainbike Checklist]] ]
