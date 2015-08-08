@@ -12,5 +12,5 @@ Diese Anleitung beschreibt, wie ein bootfähiger USB Stick unter OSX hergestellt
     # don't f*** up device name in next step or your disk will be toast
     sudo dd if=image.dmg of=/dev/disk2 bs=10m
 
-    # unmount usb stick again and use in target system 
-    diskutil unmountDisk /dev/disk2
+    # eject usb stick again and use in target system 
+    diskutil eject /dev/disk2
